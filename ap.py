@@ -10,7 +10,7 @@ from flask import Flask, request, jsonify, session, redirect, Response
 
 app = Flask(__name__)
 app.secret_key = 'wat-city-sim-change-me'
-ADMIN_USER, ADMIN_PASS = 'ive', '1234'
+ADMIN_USER, ADMIN_PASS = 'ice1482et', '1842111482'
 LOCK = threading.Lock()
 MGR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'managers.json')
 try:
