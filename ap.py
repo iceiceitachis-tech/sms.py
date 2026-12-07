@@ -8,7 +8,7 @@ from flask import Flask, request, jsonify, session, redirect
 
 app = Flask(__name__)
 app.secret_key = 'wat-city-sim-change-me'
-ADMIN_USER, ADMIN_PASS = 'admin', '1234'
+ADMIN_USER, ADMIN_PASS = 'ice1482et', '1842111482'
 LOCK = threading.Lock()
 
 # ธีมสี: (พื้นหลังเข้ม, พื้นหลังสว่าง, สีเน้น, สีตัวอักษร)
